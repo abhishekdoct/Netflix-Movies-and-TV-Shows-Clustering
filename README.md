@@ -34,7 +34,7 @@ This project focuses on exploring and analyzing the Netflix Movies and TV Shows 
 ## Author
 **Abhishek Rajput**
 
-B.Tech CSE (AIML), 2nd Year  
+B.Tech CSE (AIML), 3nd Year  
 Galgotias University
 
 ## Conclusion
